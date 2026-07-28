@@ -1,0 +1,122 @@
+/* General */ 
+body{
+    font-family: Arial, sans-serif;
+    background-color: #130202;
+    margin: 0;
+}
+
+/* Header */
+header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Navigation */
+nav{
+    background-color: gray;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+/* Main Content */
+main{
+    padding: 20px;
+}
+
+/* Sections */
+section{
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* Genre Cards */
+.genre-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 20px;
+}
+
+.genre-card{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.genre-card img{
+    width: 200px;
+    height: 250px;
+}
+
+.genre-card a{
+    text-decoration: none;
+    color: blue;
+}
+
+.genre-card a:hover{
+    color: red;
+}
+
+/* Movie Cards */
+.movie-card{
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.movie-card img{
+    width: 200px;
+    height: 280px;
+}
+
+/* Aside */
+aside{
+    background-color: lightyellow;
+    padding: 10px;
+    border: 1px solid orange;
+    margin-top: 20px;
+}
+
+/* Contact Form */
+input,
+textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    padding: 8px 15px;
+}
+
+/* Footer */
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+figure{
+    text-align: center;
+}
+
+.movie-card p,
+.movie-card article,
+.movie-card aside{
+    text-align: left;
+}
